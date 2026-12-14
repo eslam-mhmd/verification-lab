@@ -21,7 +21,7 @@ attempts, rule checks, and device redemptions — with fake data only
 
 | # | Session | Status |
 |---|---------|--------|
-| 1 | Database schema + seed scenarios (`session-1/schema.sql`) | Prepared, not yet run |
+| 1 | Database schema + seed scenarios (`session-1/schema.sql`) | Done 2026-12-14 — domains=3, scenarios=6, redemptions=1 |
 | 2 | Checking engine (rules that accept / reject / manual-review) | Planned |
 | 3 | Dashboard showing where each attempt stopped and why | Planned |
 | 4 | Six gap scenarios, run and explained | Planned |
